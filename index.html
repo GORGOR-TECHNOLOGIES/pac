@@ -1,0 +1,1421 @@
+<!DOCTYPE html> 
+<html lang="en" class="scroll-smooth"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="Puntland Aviation College - Premier aviation training 
+institution in Somalia offering pilot training, air traffic control, and aircraft maintenance 
+programs"> 
+    <meta name="keywords" content="aviation college, pilot training, Somalia aviation, aircraft 
+maintenance, air traffic control, Puntland aviation"> 
+    <title>Puntland Aviation College - Premier Aviation Training in Somalia</title> 
+     
+    <!-- Favicon --> 
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     
+    <!-- Tailwind CSS --> 
+    <script src="https://cdn.tailwindcss.com"></script> 
+    <script> 
+        tailwind.config = { 
+            darkMode: 'class', 
+            theme: { 
+                extend: { 
+                    colors: { 
+                        primary: '#0369a1', 
+                        secondary: '#0ea5e9', 
+                        accent: '#f59e0b', 
+                        dark: '#1e293b', 
+                        light: '#f8fafc', 
+                    }, 
+                    animation: { 
+                        'float': 'float 6s ease-in-out infinite', 
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite', 
+                        'typing': 'typing 3.5s steps(40, end), blink-caret .75s step-end infinite', 
+                    }, 
+                    keyframes: { 
+                        float: { 
+                            '0%, 100%': { transform: 'translateY(0)' }, 
+                            '50%': { transform: 'translateY(-20px)' }, 
+                        }, 
+                        typing: { 
+                            'from': { width: '0' }, 
+                            'to': { width: '100%' }, 
+                        }, 
+                        'blink-caret': { 
+                            'from, to': { 'border-color': 'transparent' }, 
+                            '50%': { 'border-color': '#0ea5e9' }, 
+                        }, 
+                    }, 
+                } 
+            } 
+        } 
+    </script> 
+     
+<!-- Font Awesome --> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font
+awesome/6.4.0/css/all.min.css"> 
+<!-- Google Fonts --> 
+<link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+<link 
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=
+ swap" rel="stylesheet"> 
+<!-- GSAP --> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script> 
+<style> 
+:root { --primary: #0369a1; --secondary: #0ea5e9; --accent: #f59e0b; --dark: #1e293b; --light: #f8fafc; 
+} 
+.dark { --primary: #0ea5e9; --secondary: #38bdf8; 
+            --accent: #fbbf24; 
+            --dark: #f8fafc; 
+            --light: #1e293b; 
+        } 
+         
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: var(--light); 
+            color: var(--dark); 
+            overflow-x: hidden; 
+            scroll-behavior: smooth; 
+        } 
+         
+        .text-gradient { 
+            background: linear-gradient(90deg, var(--primary), var(--secondary)); 
+            -webkit-background-clip: text; 
+            background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+        } 
+         
+        .bg-gradient { 
+            background: linear-gradient(135deg, var(--primary), var(--secondary)); 
+        } 
+         
+        .btn { 
+            transition: all 0.3s ease; 
+            transform: translateZ(0); 
+        } 
+         
+        .btn:hover { 
+            transform: translateY(-3px) translateZ(0); 
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); 
+        } 
+         
+        .btn:active { 
+            transform: translateY(-1px) translateZ(0); 
+        } 
+         
+        .card-hover { 
+            transition: all 0.3s ease; 
+            transform: translateZ(0); 
+        } 
+         
+        .card-hover:hover { 
+            transform: translateY(-10px) translateZ(0); 
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); 
+        } 
+         
+        .video-overlay { 
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%); 
+        } 
+         
+.parallax { 
+background-attachment: fixed; 
+background-position: center; 
+background-repeat: no-repeat; 
+background-size: cover; 
+} 
+.hamburger-line { 
+transition: all 0.3s ease; 
+} 
+.hamburger.active .hamburger-line:nth-child(1) { 
+transform: rotate(45deg) translate(6px, 6px); 
+} 
+.hamburger.active .hamburger-line:nth-child(2) { 
+opacity: 0; 
+} 
+.hamburger.active .hamburger-line:nth-child(3) { 
+transform: rotate(-45deg) translate(6px, -6px); 
+} 
+.partner-scroll { 
+animation: scroll 30s linear infinite; 
+} 
+         
+        @keyframes scroll { 
+            0% { transform: translateX(0); } 
+            100% { transform: translateX(-50%); } 
+        } 
+         
+        .typing-animation { 
+            border-right: 3px solid; 
+            white-space: nowrap; 
+            overflow: hidden; 
+            animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite; 
+        } 
+         
+        .floating { 
+            animation: float 6s ease-in-out infinite; 
+        } 
+         
+        .wave { 
+            animation: wave 2.5s infinite; 
+        } 
+         
+        @keyframes wave { 
+            0% { transform: rotate(0deg); } 
+            10% { transform: rotate(14deg); } 
+            20% { transform: rotate(-8deg); } 
+            30% { transform: rotate(14deg); } 
+40% { transform: rotate(-4deg); } 
+50% { transform: rotate(10deg); } 
+60% { transform: rotate(0deg); } 
+100% { transform: rotate(0deg); } 
+} 
+/* Improved accessibility for focus states */ 
+a:focus, button:focus, input:focus, select:focus, textarea:focus { 
+outline: 2px solid var(--accent); 
+outline-offset: 2px; 
+} 
+/* Smooth transitions for dark mode */ 
+.transition-colors { 
+transition-property: color, background-color, border-color, fill, stroke; 
+transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); 
+transition-duration: 300ms; 
+} 
+/* Better image rendering */ 
+img { 
+image-rendering: -webkit-optimize-contrast; 
+} 
+/* Scrollbar styling */ 
+::-webkit-scrollbar { 
+width: 8px; 
+height: 8px; 
+} 
+::-webkit-scrollbar-track { 
+background: #f1f1f1; 
+} 
+::-webkit-scrollbar-thumb { 
+background: var(--primary); 
+border-radius: 4px; 
+} 
+::-webkit-scrollbar-thumb:hover { 
+background: var(--secondary); 
+} 
+.dark ::-webkit-scrollbar-track { 
+background: #1e293b; 
+} 
+.dark ::-webkit-scrollbar-thumb { 
+background: var(--secondary); 
+} 
+/* Preloader animation */ 
+        @keyframes spin { 
+            0% { transform: rotate(0deg); } 
+            100% { transform: rotate(360deg); } 
+        } 
+         
+        .animate-spin { 
+            animation: spin 1s linear infinite; 
+        } 
+         
+        /* Pulse animation */ 
+        @keyframes pulse { 
+            0%, 100% { opacity: 1; } 
+            50% { opacity: 0.5; } 
+        } 
+         
+        .animate-pulse-slow { 
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite; 
+        } 
+         
+        /* Bounce animation */ 
+        @keyframes bounce { 
+            0%, 100% { transform: translateY(0); } 
+            50% { transform: translateY(-20px); } 
+        } 
+         
+        .animate-bounce { 
+animation: bounce 2s infinite; 
+} 
+</style> 
+</head> 
+<body class="antialiased"> 
+<!-- Preloader --> 
+<div id="preloader" class="fixed inset-0 z-[9999] flex items-center justify-center bg-white 
+dark:bg-slate-900 transition-opacity duration-500"> 
+<div class="relative"> 
+<div class="w-16 h-16 border-4 border-primary dark:border-secondary border-t
+transparent rounded-full animate-spin"></div> 
+<div class="absolute inset-0 flex items-center justify-center"> 
+<img src="logo.jpg" alt="PAC Logo" class="w-8 h-8 animate-pulse-slow"> 
+</div> 
+</div> 
+</div> 
+<!-- Navigation --> 
+<nav id="navbar" class="fixed w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm transition-all duration-300">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <a href="#home" class="flex items-center">
+                    <img src="nav logo.jpg" alt="Puntland Aviation College" class="h-10">
+                    <span class="ml-2 text-xl font-bold text-primary dark:text-secondary">PAC</span>
+                </a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden lg:flex items-center space-x-8">
+                <a href="#home" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium transition-colors duration-300">Home</a>
+                <a href="#about" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium transition-colors duration-300">About</a>
+                <a href="#programs" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium transition-colors duration-300">Programs</a>
+                <a href="#partners" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium transition-colors duration-300">Partners</a>
+                <a href="#gallery" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium transition-colors duration-300">Gallery</a>
+                <a href="#contact" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium transition-colors duration-300">Contact</a>
+                
+                <!-- CTA Button -->
+                <a href="#contact" class="btn bg-primary hover:bg-secondary text-white px-6 py-2 rounded-full font-medium ml-4 transition-all duration-300">Apply Now</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="lg:hidden flex items-center">
+                <button id="hamburger" aria-label="Toggle menu" class="hamburger w-8 h-8 flex flex-col justify-between cursor-pointer focus:outline-none">
+                    <span class="hamburger-line block w-full h-1 bg-dark dark:bg-light rounded-full transition-all duration-300 origin-left"></span>
+                    <span class="hamburger-line block w-full h-1 bg-dark dark:bg-light rounded-full transition-all duration-300"></span>
+                    <span class="hamburger-line block w-full h-1 bg-dark dark:bg-light rounded-full transition-all duration-300 origin-left"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden bg-white dark:bg-slate-800 shadow-lg transition-all duration-300 overflow-hidden" style="max-height: 0;">
+        <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+            <a href="#home" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium py-2 transition-colors duration-300">Home</a>
+            <a href="#about" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium py-2 transition-colors duration-300">About</a>
+            <a href="#programs" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium py-2 transition-colors duration-300">Programs</a>
+            <a href="#partners" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium py-2 transition-colors duration-300">Partners</a>
+            <a href="#gallery" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium py-2 transition-colors duration-300">Gallery</a>
+            <a href="#contact" class="nav-link text-dark dark:text-light hover:text-primary dark:hover:text-secondary font-medium py-2 transition-colors duration-300">Contact</a>
+            <a href="#apply" class="btn bg-primary hover:bg-secondary text-white px-6 py-3 rounded-full font-medium text-center transition-all duration-300">Apply Now</a>
+        </div>
+    </div>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const navLinks = document.querySelectorAll('#mobileMenu a');
+    
+    // Toggle mobile menu
+    hamburger.addEventListener('click', function() {
+        // Toggle hamburger animation
+        hamburger.classList.toggle('active');
+        
+        // Toggle mobile menu
+        if (mobileMenu.style.maxHeight === '0px' || !mobileMenu.style.maxHeight) {
+            mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
+        } else {
+            mobileMenu.style.maxHeight = '0';
+        }
+    });
+    
+    // Close menu when clicking a link
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            mobileMenu.style.maxHeight = '0';
+        });
+    });
+});
+</script>
+
+<style>
+.hamburger.active .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    width: 100%;
+}
+
+.hamburger.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+    transform: translateX(-20px);
+}
+
+.hamburger.active .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    width: 100%;
+}
+</style>
+<!-- Hero Section with Video Background --> 
+<!-- Hero Section with Video Background -->
+<section id="home" class="relative h-screen w-full flex items-center justify-center overflow-hidden bg-primary dark:bg-slate-900">
+    <!-- Fallback background color if video doesn't load -->
+    <div class="absolute inset-0 bg-primary dark:bg-slate-900"></div>
+    
+    <!-- Video Background -->
+    <video autoplay loop muted playsinline class="absolute w-full h-full object-cover opacity-80">
+        <source src="bg vide.mp4" type="video/mp4">
+        <source src="bg vide.mp4" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+    
+    <!-- Video overlay for better text contrast -->
+    <div class="video-overlay absolute inset-0 bg-gradient-to-b from-black/40 to-black/70"></div>
+    
+    <!-- Hero content -->
+    <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 text-white">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+            <span class="text-white">Puntland Aviation College</span>
+        </h1>
+        <p class="text-lg sm:text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-gray-100">
+            Shaping the future of African aviation through world-class training and education
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#programs" class="btn bg-white text-primary hover:bg-gray-100 px-8 py-3 rounded-full font-medium transform transition-transform duration-300 hover:-translate-y-1">
+                Explore Programs <i class="fas fa-chevron-right ml-2"></i>
+            </a>
+            <a href="#contact" class="btn bg-transparent border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-3 rounded-full font-medium transform transition-transform duration-300 hover:-translate-y-1">
+                Contact Us <i class="fas fa-envelope ml-2"></i>
+            </a>
+        </div>
+    </div>
+    
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <a href="#about" class="text-white text-4xl">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </div>
+</section>
+<!-- About Section --> 
+<section id="about" class="py-20 bg-gradient-to-b from-white to-gray-50 dark:from-slate-900 
+dark:to-slate-800"> 
+<div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
+<div class="text-center mb-16"> 
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4"> 
+<span class="text-gradient">About PAC</span> 
+</h2> 
+<div class="w-24 h-1 bg-primary dark:bg-secondary mx-auto mb-6"></div> 
+<p class="text-lg sm:text-xl max-w-4xl mx-auto text-gray-600 dark:text-gray-300"> 
+Puntland Aviation College is the premier aviation training institution in Somalia, 
+dedicated to excellence in aviation education and producing highly skilled professionals for the 
+growing African aviation industry. 
+</p> 
+</div> 
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"> 
+<div class="space-y-8"> 
+<div class="bg-white dark:bg-slate-800 p-8 rounded-xl shadow-lg card-hover 
+transition-all duration-300"> 
+                        <h3 class="text-2xl sm:text-3xl font-bold mb-4 text-primary dark:text-secondary"> 
+                            <i class="fas fa-bullseye mr-3"></i> Our Mission 
+                        </h3> 
+                        <p class="text-gray-600 dark:text-gray-300"> 
+                            To provide world-class aviation training that meets international standards, 
+producing skilled professionals who will drive the growth of Somalia's aviation sector and 
+contribute to the development of safe, efficient air transport across Africa. 
+                        </p> 
+                    </div> 
+                     
+                    <div class="bg-white dark:bg-slate-800 p-8 rounded-xl shadow-lg card-hover 
+transition-all duration-300"> 
+                        <h3 class="text-2xl sm:text-3xl font-bold mb-4 text-primary dark:text-secondary"> 
+                            <i class="fas fa-eye mr-3"></i> Our Vision 
+                        </h3> 
+                        <p class="text-gray-600 dark:text-gray-300"> 
+                            To become the leading aviation training center in East Africa, recognized 
+internationally for excellence in producing highly competent aviation professionals who meet 
+global industry standards and contribute to aviation safety and development. 
+                        </p> 
+                    </div> 
+                     
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6"> 
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-lg text-center card
+hover transition-all duration-300"> 
+                            <div class="text-4xl text-primary dark:text-secondary mb-3"> 
+                                <i class="fas fa-users"></i> 
+                            </div> 
+                            <h4 class="text-xl font-bold mb-2">500+</h4> 
+                            <p class="text-gray-600 dark:text-gray-300">Students Trained</p> 
+                        </div> 
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-lg text-center card
+hover transition-all duration-300"> 
+                            <div class="text-4xl text-primary dark:text-secondary mb-3"> 
+                                <i class="fas fa-graduation-cap"></i> 
+                            </div> 
+                            <h4 class="text-xl font-bold mb-2">98%</h4> 
+                            <p class="text-gray-600 dark:text-gray-300">Graduation Rate</p> 
+                        </div> 
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-lg text-center card
+hover transition-all duration-300"> 
+                            <div class="text-4xl text-primary dark:text-secondary mb-3"> 
+                                <i class="fas fa-plane"></i> 
+                            </div> 
+                            <h4 class="text-xl font-bold mb-2">50+</h4> 
+                            <p class="text-gray-600 dark:text-gray-300">Industry Partners</p> 
+                        </div> 
+                        <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-lg text-center card
+hover transition-all duration-300"> 
+                            <div class="text-4xl text-primary dark:text-secondary mb-3"> 
+                                <i class="fas fa-chalkboard-user"></i> 
+                            </div> 
+                            <h4 class="text-xl font-bold mb-2">20+</h4> 
+                            <p class="text-gray-600 dark:text-gray-300">Certified Instructors</p> 
+                        </div> 
+                    </div> 
+                </div> 
+                 
+                <div class="relative h-full min-h-[400px] rounded-2xl overflow-hidden shadow-2xl 
+transition-all duration-300 hover:shadow-3xl"> 
+                    <img src="pac students.jpg" alt="PAC Students" class="w-full h-full object
+cover transition-transform duration-500 hover:scale-105"> 
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex 
+items-end p-8"> 
+                        <div> 
+                            <h3 class="text-white text-2xl sm:text-3xl font-bold mb-2">Our students at 
+graduation ceremony</h3> 
+                            <p class="text-gray-200">Hands-on experience with modern aviation equipment 
+and simulators</p> 
+                        </div> 
+                    </div> 
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary dark:bg-secondary 
+rounded-full flex items-center justify-center text-white text-4xl transform rotate-12 transition-all 
+duration-500 hover:rotate-0 hover:scale-110"> 
+                        <i class="fas fa-certificate"></i> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <!-- Programs Section --> 
+    <section id="programs" class="py-20 bg-gray-50 dark:bg-slate-800"> 
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
+            <div class="text-center mb-16"> 
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4"> 
+                    <span class="text-gradient">Our Programs</span> 
+                </h2> 
+                <div class="w-24 h-1 bg-primary dark:bg-secondary mx-auto mb-6"></div> 
+                <p class="text-lg sm:text-xl max-w-4xl mx-auto text-gray-600 dark:text-gray-300"> 
+                    We offer comprehensive aviation training programs designed to meet international 
+standards and prepare students for successful careers in the aviation industry. 
+                </p> 
+            </div> 
+             
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"> 
+                <!-- Pilot Training --> 
+                <div class="bg-white dark:bg-slate-700 rounded-xl overflow-hidden shadow-lg card
+hover transition-all duration-300"> 
+                    <div class="h-48 bg-primary dark:bg-secondary flex items-center justify-center 
+relative overflow-hidden"> 
+                        <i class="fas fa-plane text-white text-6xl z-10"></i> 
+                        <div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-secondary/80 
+opacity-90"></div> 
+                    </div> 
+                    <div class="p-8"> 
+                        <h3 class="text-2xl font-bold mb-3 text-dark dark:text-light">Airport Operations</h3> 
+                        <p class="text-gray-600 dark:text-gray-300 mb-6"> 
+                      Understand the full scope of airside and landside airport operations including ground handling, terminal services, and logistics. Ideal for those pursuing careers in airport management and airline support roles.
+                        </p> 
+                        <ul class="space-y-3 mb-8"> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Ground Handling & Ramp Services</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Passenger & Baggage Handling </span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Airside Safety & Airport Layout</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Terminal & Facility Management</span> 
+                            </li> 
+                        </ul> 
+                        <a href="#contact" class="btn bg-primary hover:bg-secondary text-white w-full 
+text-center py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none 
+focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary/50"> 
+                            Apply Now <i class="fas fa-arrow-right ml-2"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+                 
+                <!-- Air Traffic Control --> 
+                <div class="bg-white dark:bg-slate-700 rounded-xl overflow-hidden shadow-lg card
+hover transition-all duration-300"> 
+                    <div class="h-48 bg-primary dark:bg-secondary flex items-center justify-center 
+relative overflow-hidden"> 
+                        <i class="fas fa-tower-broadcast text-white text-6xl z-10"></i> 
+                        <div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-secondary/80 
+opacity-90"></div> 
+                    </div> 
+                    <div class="p-8"> 
+                        <h3 class="text-2xl font-bold mb-3 text-dark dark:text-light"> Flight Dispatch</h3> 
+                        <p class="text-gray-600 dark:text-gray-300 mb-6"> 
+                          Gain the critical skills needed to plan, release, and monitor aircraft flight paths. This course equips you to become a licensed flight dispatcher working closely with pilots and air traffic control.
+                        </p> 
+                        <ul class="space-y-3 mb-8"> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Aircraft Performance & Limitations</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Meteorology & Weather Interpretation</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Flight Planning & Route Navigation</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Regulatory Compliance & Communication</span> 
+                            </li> 
+                        </ul> 
+                        <a href="#contact" class="btn bg-primary hover:bg-secondary text-white w-full 
+text-center py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none 
+focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary/50"> 
+                            Apply Now <i class="fas fa-arrow-right ml-2"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+                 
+                <!-- Aircraft Maintenance --> 
+                <div class="bg-white dark:bg-slate-700 rounded-xl overflow-hidden shadow-lg card
+hover transition-all duration-300"> 
+                    <div class="h-48 bg-primary dark:bg-secondary flex items-center justify-center 
+relative overflow-hidden"> 
+                        <i class="fas fa-screwdriver-wrench text-white text-6xl z-10"></i> 
+                        <div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-secondary/80 
+opacity-90"></div> 
+                    </div> 
+                    <div class="p-8"> 
+                        <h3 class="text-2xl font-bold mb-3 text-dark dark:text-light">Aviation Security</h3> 
+                        <p class="text-gray-600 dark:text-gray-300 mb-6"> 
+                           Learn key international aviation security protocols, threat assessment, and passenger screening procedures. This course prepares you for roles in airport and airline security enforcement and compliance.
+                        </p> 
+                        <ul class="space-y-3 mb-8"> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300"> Security Screening Techniques</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Threat & Risk Assessment</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">Access Control & Surveillance</span> 
+                            </li> 
+                            <li class="flex items-center"> 
+                                <i class="fas fa-check text-green-500 mr-3"></i> 
+                                <span class="text-gray-600 dark:text-gray-300">SEmergency Response Protocols</span> 
+                            </li> 
+                        </ul> 
+                        <a href="#contact" class="btn bg-primary hover:bg-secondary text-white w-full 
+text-center py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none 
+focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary/50"> 
+                            Apply Now <i class="fas fa-arrow-right ml-2"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+             
+            <!-- <div class="text-center mt-16"> 
+                <a href="#programs" class="inline-flex items-center text-primary dark:text-secondary 
+font-medium hover:underline transition-colors duration-300"> 
+                    View All Programs 
+                    <i class="fas fa-chevron-right ml-2 transition-transform duration-300 group
+hover:translate-x-1"></i> 
+                </a> 
+            </div>  -->
+        </div> 
+    </section> 
+ 
+    <!-- Partners Section --> 
+    <section id="partners" class="py-20 bg-white dark:bg-slate-900"> 
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
+            <div class="text-center mb-16"> 
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4"> 
+                    <span class="text-gradient">Our Partners</span> 
+                </h2> 
+                <div class="w-24 h-1 bg-primary dark:bg-secondary mx-auto mb-6"></div> 
+                <p class="text-lg sm:text-xl max-w-4xl mx-auto text-gray-600 dark:text-gray-300"> 
+                    We collaborate with leading aviation organizations worldwide to ensure our training 
+meets international standards and provides students with global opportunities. 
+                </p> 
+            </div> 
+             
+            <div class="relative overflow-hidden py-12"> 
+                <div class="partner-scroll flex items-center space-x-16 md:space-x-24"> 
+                    <img src="icao.png" alt="ICAO" class="h-16 md:h-20 opacity
+80 hover:opacity-100 transition-opacity duration-300"> 
+                    <img src="iata.png" alt="IATA" class="h-16 md:h-20 opacity-80 
+hover:opacity-100 transition-opacity duration-300"> 
+                    <img src="scaa.png" alt="SCAA" class="h-16 md:h-20 opacity
+80 hover:opacity-100 transition-opacity duration-300"> 
+                    <img src="faa.svg" alt="FAA" class="h-16 md:h-20 opacity-80 
+hover:opacity-100 transition-opacity duration-300"> 
+                    <img src="easa.jpeg" alt="EASA" class="h-16 md:h-20 opacity
+80 hover:opacity-100 transition-opacity duration-300"> 
+                    <img src="boeing.png" alt="Boeing" class="h-16 md:h-20 
+opacity-80 hover:opacity-100 transition-opacity duration-300"> 
+                    <img src="airbus.png" alt="Airbus" class="h-16 md:h-20 
+opacity-80 hover:opacity-100 transition-opacity duration-300"> 
+                    <img src="embraer.png" alt="Embraer" class="h-16 md:h-20 
+opacity-80 hover:opacity-100 transition-opacity duration-300"> 
+<!-- Duplicate for seamless looping --> 
+<img src="icao.png" alt="ICAO" class="h-16 md:h-20 opacity
+80 hover:opacity-100 transition-opacity duration-300"> 
+<img src="iata.png" alt="IATA" class="h-16 md:h-20 opacity-80 
+hover:opacity-100 transition-opacity duration-300"> 
+<img src="scaa.png" alt="SCAA" class="h-16 md:h-20 opacity
+80 hover:opacity-100 transition-opacity duration-300"> 
+<img src="faa.svg" alt="FAA" class="h-16 md:h-20 opacity-80 
+hover:opacity-100 transition-opacity duration-300"> 
+<img src="easa.jpeg" alt="EASA" class="h-16 md:h-20 opacity
+80 hover:opacity-100 transition-opacity duration-300"> 
+<img src="boeing.png" alt="Boeing" class="h-16 md:h-20 
+opacity-80 hover:opacity-100 transition-opacity duration-300"> 
+<img src="airbus.png" alt="Airbus" class="h-16 md:h-20 
+opacity-80 hover:opacity-100 transition-opacity duration-300"> 
+<img src="embraer.png" alt="Embraer" class="h-16 md:h-20 
+opacity-80 hover:opacity-100 transition-opacity duration-300"> 
+</div> 
+</div> 
+</div> 
+</section> 
+<!-- Gallery Section --> 
+<section id="gallery" class="py-20 bg-gray-50 dark:bg-slate-800"> 
+<div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
+<div class="text-center mb-16"> 
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4"> 
+                    <span class="text-gradient">Gallery</span> 
+                </h2> 
+                <div class="w-24 h-1 bg-primary dark:bg-secondary mx-auto mb-6"></div> 
+                <p class="text-lg sm:text-xl max-w-4xl mx-auto text-gray-600 dark:text-gray-300"> 
+                    See our students in action and explore our world-class training facilities through 
+these moments captured on campus. 
+                </p> 
+            </div> 
+             
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"> 
+                <!-- Gallery Item 1 --> 
+                <div class="group relative rounded-xl overflow-hidden shadow-lg h-64 transition-all 
+duration-500 hover:shadow-2xl gallery-item"> 
+                    <img src="at the airport.jpg" alt="at the airport" class="w-full h-full 
+object-cover transform group-hover:scale-105 transition-transform duration-500"> 
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to
+transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p
+6"> 
+                        <div> 
+                            <h3 class="text-white text-xl font-bold mb-1">training Session</h3> 
+                            <p class="text-gray-200">Students practicing class theories with 
+instructor</p> 
+                        </div> 
+                    </div> 
+                </div> 
+                 
+                <!-- Gallery Item 2 --> 
+                <div class="group relative rounded-xl overflow-hidden shadow-lg h-64 transition-all 
+duration-500 hover:shadow-2xl gallery-item"> 
+                    <img src="classroom.jpg" alt="Classroom Session" class="w
+full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"> 
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to
+transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p
+6"> 
+                        <div> 
+                            <h3 class="text-white text-xl font-bold mb-1">Classroom Session</h3> 
+                            <p class="text-gray-200">Theory lessons in our modern classrooms</p> 
+                        </div> 
+                    </div> 
+                </div> 
+                 
+                <!-- Gallery Item 3 --> 
+                <div class="group relative rounded-xl overflow-hidden shadow-lg h-64 transition-all 
+duration-500 hover:shadow-2xl gallery-item"> 
+                    <img src="grad.jpg" alt="Graduation" class="w-full h-full 
+object-cover transform group-hover:scale-105 transition-transform duration-500"> 
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to
+transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p
+6"> 
+                        <div> 
+                            <h3 class="text-white text-xl font-bold mb-1">Graduation</h3> 
+                            <p class="text-gray-200">Our proud graduates celebrating their 
+achievements</p> 
+                        </div> 
+                    </div> 
+                </div> 
+                 
+                <!-- Gallery Item 4 --> 
+                <div class="group relative rounded-xl overflow-hidden shadow-lg h-64 transition-all 
+duration-500 hover:shadow-2xl gallery-item"> 
+                    <img src="exam.jpg" alt="Examination" class="w
+full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"> 
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to
+transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p
+6"> 
+                        <div> 
+                            <h3 class="text-white text-xl font-bold mb-1">Examination Days</h3> 
+                            <p class="text-gray-200">Students doing exams based on what they practised and what they learned in class   </div> 
+                    </div> 
+                </div> 
+                 
+                <!-- Gallery Item 5 --> 
+                <div class="group relative rounded-xl overflow-hidden shadow-lg h-64 transition-all 
+duration-500 hover:shadow-2xl gallery-item"> 
+                    <img src="marshalling course.jpg" alt="Marshalling" 
+class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration
+500"> 
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to
+transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p
+6"> 
+                        <div> 
+                            <h3 class="text-white text-xl font-bold mb-1">Marshalling Training</h3> 
+                            <p class="text-gray-200">Hands-on marshalling equipment</p> 
+                        </div> 
+                    </div> 
+                </div> 
+                 
+                <!-- Gallery Item 6 --> 
+                <div class="group relative rounded-xl overflow-hidden shadow-lg h-64 transition-all 
+duration-500 hover:shadow-2xl gallery-item"> 
+                    <img src="campus.jpg" alt="Campus View" class="w-full h-full 
+object-cover transform group-hover:scale-105 transition-transform duration-500"> 
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to
+transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p
+6"> 
+                        <div> 
+                            <h3 class="text-white text-xl font-bold mb-1">Campus View</h3> 
+                            <p class="text-gray-200">Our state-of-the-art training facility</p> 
+                        </div> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <!-- Testimonials Section --> 
+    <section class="py-20 bg-primary dark:bg-secondary text-white"> 
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
+            <div class="text-center mb-16"> 
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4"> 
+                    What Our Students Say 
+                </h2> 
+                <div class="w-24 h-1 bg-white mx-auto mb-6"></div> 
+                <p class="text-lg sm:text-xl max-w-4xl mx-auto text-white/90"> 
+                    Hear from our graduates about their experiences at Puntland Aviation College and 
+how it shaped their careers. 
+                </p> 
+            </div> 
+             
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8"> 
+                <!-- Testimonial 1 --> 
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm transition-all duration-300 
+hover:bg-white/20"> 
+                    <div class="flex items-center mb-6"> 
+                        <img src="apdalla messi.jpg" alt="Ahmed Mohamed" 
+class="w-16 h-16 rounded-full object-cover border-2 border-white"> 
+                        <div class="ml-4"> 
+                            <h4 class="font-bold text-lg">Abdalla Sheikh</h4> 
+                            <p class="text-white/80">security Supervisor</p> 
+                        </div> 
+                    </div> 
+                    <p class="italic mb-6"> 
+                        "PAC provided me with the skills and confidence to pursue my dream career. The 
+instructors are world-class and the facilities are exceptional. The hands-on training prepared me 
+perfectly for my first job with an airport." 
+                    </p> 
+                    <div class="flex text-yellow-300"> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                    </div> 
+                </div> 
+                 
+                <!-- Testimonial 2 --> 
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm transition-all duration-300 
+hover:bg-white/20"> 
+                    <div class="flex items-center mb-6"> 
+                        <img src="hafsa.jpg" alt="Aisha Hassan" class="w-16 
+h-16 rounded-full object-cover border-2 border-white"> 
+                        <div class="ml-4"> 
+                            <h4 class="font-bold text-lg">Hafsa Ahmed</h4> 
+                            <p class="text-white/80">Air Traffic Controller</p> 
+                        </div> 
+                    </div> 
+                    <p class="italic mb-6"> 
+                        "The ATC program at PAC gave me hands-on experience with modern equipment 
+and prepared me perfectly for my career. I'm now working at Garowe Airport! The 
+instructors had real-world experience that made all the difference." 
+                    </p> 
+                    <div class="flex text-yellow-300"> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                    </div> 
+                </div> 
+                 
+                <!-- Testimonial 3 --> 
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm transition-all duration-300 
+hover:bg-white/20"> 
+                    <div class="flex items-center mb-6"> 
+                        <img src="amino.jpg" alt="Omar Abdullahi" 
+class="w-16 h-16 rounded-full object-cover border-2 border-white"> 
+                        <div class="ml-4"> 
+                            <h4 class="font-bold text-lg">Amino Ahmed</h4> 
+                            <p class="text-white/80">Marshaller</p> 
+                        </div> 
+                    </div> 
+                    <p class="italic mb-6"> 
+                        "Puntland Aviation College provided me with hands-on training and a deep understanding of airside operations. Their instructors are seasoned professionals who prepared me for real-world ground handling challenges. I’m now confidently working at a busy regional airport thanks to their guidance" 
+                    </p> 
+                    <div class="flex text-yellow-300"> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+                        <i class="fas fa-star"></i> 
+<i class="fas fa-star-half-alt"></i> 
+</div> 
+</div> 
+</div> 
+</div> 
+</section> 
+<!-- CTA Section --> 
+<section class="parallax py-32 bg-fixed" style="background-image: url('images/cta-bg.jpg');"> 
+<div class="absolute inset-0 bg-black/50"></div> 
+<div class="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center"> 
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6">Ready to wear aviation badge?</h2> 
+<p class="text-xl text-white/90 mb-8 max-w-3xl mx-auto"> 
+Join Puntland Aviation College today and launch your career in the exciting world of 
+aviation. Our admissions team is ready to guide you through the application process. 
+</p> 
+<div class="flex flex-col sm:flex-row justify-center gap-4"> 
+<a href="#contact" class="btn bg-accent hover:bg-yellow-500 text-dark px-8 py-4 
+rounded-full font-bold transform transition-transform duration-300 hover:-translate-y-1 
+focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset
+accent/50"> 
+Apply Now <i class="fas fa-paper-plane ml-2"></i> 
+</a> 
+<a href="#contact" class="btn bg-white hover:bg-gray-100 text-dark px-8 py-4 rounded
+full font-bold transform transition-transform duration-300 hover:-translate-y-1 focus:outline
+none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-white/50"> 
+Contact Admissions <i class="fas fa-phone ml-2"></i> 
+                </a> 
+            </div> 
+        </div> 
+    </section> 
+ 
+    <!-- Contact Section --> 
+    <section id="contact" class="py-20 bg-white dark:bg-slate-900"> 
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
+            <div class="text-center mb-16"> 
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4"> 
+                    <span class="text-gradient">Contact Us</span> 
+                </h2> 
+                <div class="w-24 h-1 bg-primary dark:bg-secondary mx-auto mb-6"></div> 
+                <p class="text-lg sm:text-xl max-w-4xl mx-auto text-gray-600 dark:text-gray-300"> 
+                    Get in touch with us for more information about our programs and admission 
+process. Our team is ready to answer your questions. 
+                </p> 
+            </div> 
+             
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12"> 
+                <div class="space-y-8"> 
+                    <div class="flex items-start"> 
+                        <div class="text-primary dark:text-secondary text-2xl w-10"> 
+                            <i class="fas fa-map-marker-alt"></i> 
+                        </div> 
+                        <div> 
+                            <h3 class="text-xl font-bold mb-2 text-dark dark:text-light">Location</h3> 
+                            <p class="text-gray-600 dark:text-gray-300"> 
+                                Aviation Road, Garowe<br> 
+                                Puntland, Somalia 
+                            </p> 
+                        </div> 
+                    </div> 
+                     
+                    <div class="flex items-start"> 
+                        <div class="text-primary dark:text-secondary text-2xl w-10"> 
+                            <i class="fas fa-phone-alt"></i> 
+                        </div> 
+                        <div> 
+                            <h3 class="text-xl font-bold mb-2 text-dark dark:text-light">Phone</h3> 
+                            <p class="text-gray-600 dark:text-gray-300"> 
+                                Main: +252 906791694<br> 
+                                Admissions: +252 905629600<br> 
+                            </p> 
+                        </div> 
+                    </div> 
+                     
+                    <div class="flex items-start"> 
+                        <div class="text-primary dark:text-secondary text-2xl w-10"> 
+                            <i class="fas fa-envelope"></i> 
+                        </div> 
+                        <div> 
+                            <h3 class="text-xl font-bold mb-2 text-dark dark:text-light">Email</h3> 
+                            <p class="text-gray-600 dark:text-gray-300"> 
+                                info@pac.edu.so<br> 
+                                admissions@pac.edu.so<br> 
+                                careers@pac.edu.so 
+                            </p> 
+                        </div> 
+                    </div> 
+                     
+                    <div class="flex items-start"> 
+                        <div class="text-primary dark:text-secondary text-2xl w-10"> 
+                            <i class="fas fa-clock"></i> 
+                        </div> 
+                        <div> 
+                            <h3 class="text-xl font-bold mb-2 text-dark dark:text-light">Working Hours</h3> 
+                            <p class="text-gray-600 dark:text-gray-300"> 
+                                Saturday - Thursday: 7:00 AM - 5:00 PM<br> 
+                                thursday-afternoon & friday-afternoon: 4:00 pm - 8:30 pm
+                            </p> 
+                        </div> 
+                    </div> 
+                     
+                    <div class="pt-4"> 
+                        <h4 class="text-lg font-bold mb-4 text-dark dark:text-light">Follow Us</h4> 
+                        <div class="flex space-x-4"> 
+                            <a href="https://www.facebook.com/profile.php?id=100075988234914" class="text-2xl text-gray-600 dark:text-gray-300 hover:text-primary 
+dark:hover:text-secondary transition-colors duration-300" aria-label="Facebook"> 
+                                <i class="fab fa-facebook"></i> 
+                            </a>  
+                            <a href="https://www.instagram.com/pac_collage1?igsh=ZGhyMmUxa3VpMnZj" class="text-2xl text-gray-600 dark:text-gray-300 hover:text-primary 
+dark:hover:text-secondary transition-colors duration-300" aria-label="Instagram"> 
+                                <i class="fab fa-instagram"></i> 
+                            </a> 
+                            <a href="https://www.tiktok.com/@puntland_aviation?_t=ZM-8yOLGU9QXrh&_r=1" class="text-2xl text-gray-600 dark:text-gray-300 hover:text-primary 
+dark:hover:text-secondary transition-colors duration-300" aria-label="tiktok"> 
+                                <i class="fab fa-tiktok"></i> 
+                            </a> 
+                        </div> 
+                    </div> 
+                </div> 
+                 
+                <div class="bg-white dark:bg-slate-800 p-8 rounded-xl shadow-lg transition-all 
+duration-300 hover:shadow-xl"> 
+                    <h3 class="text-2xl font-bold mb-6 text-dark dark:text-light">Send Us a 
+Message</h3> 
+                    <form id="contactForm" class="space-y-4"> 
+                        <div> 
+                            <label for="name" class="block mb-2 font-medium text-dark dark:text
+light">Full Name *</label> 
+                            <input type="text" id="name" required class="w-full px-4 py-3 rounded-lg 
+border border-gray-300 dark:border-slate-600 dark:bg-slate-700 focus:outline-none focus:ring-2 
+focus:ring-primary dark:focus:ring-secondary text-dark dark:text-light transition-colors duration
+300"> 
+                        </div> 
+                         
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4"> 
+                            <div> 
+                                <label for="email" class="block mb-2 font-medium text-dark dark:text
+light">Email Address *</label> 
+                                <input type="email" id="email" required class="w-full px-4 py-3 rounded-lg 
+border border-gray-300 dark:border-slate-600 dark:bg-slate-700 focus:outline-none focus:ring-2 
+focus:ring-primary dark:focus:ring-secondary text-dark dark:text-light transition-colors duration
+300"> 
+                            </div> 
+                             
+                            <div> 
+                                <label for="phone" class="block mb-2 font-medium text-dark dark:text
+light">Phone Number</label> 
+                                <input type="tel" id="phone" class="w-full px-4 py-3 rounded-lg border 
+border-gray-300 dark:border-slate-600 dark:bg-slate-700 focus:outline-none focus:ring-2 
+focus:ring-primary dark:focus:ring-secondary text-dark dark:text-light transition-colors duration
+300"> 
+                            </div> 
+                        </div> 
+                         
+                        <div> 
+                            <label for="program" class="block mb-2 font-medium text-dark dark:text
+light">Program of Interest *</label> 
+                            <select id="program" required class="w-full px-4 py-3 rounded-lg border border
+gray-300 dark:border-slate-600 dark:bg-slate-700 focus:outline-none focus:ring-2 focus:ring
+primary dark:focus:ring-secondary text-dark dark:text-light transition-colors duration-300"> 
+                                <option value="">Select a program</option> 
+                                <option value="atc">Air Traffic Control</option> 
+                                <option value="maintenance">Airport Operations</option> 
+                                <option value="aviation-management">Aviation security</option> 
+                                <option value="short-courses">Short Courses</option> 
+                                <option value="other">Other</option> 
+                            </select> 
+                        </div> 
+                         
+                        <div> 
+                            <label for="message" class="block mb-2 font-medium text-dark dark:text
+light">Message *</label> 
+                            <textarea id="message" rows="4" required class="w-full px-4 py-3 rounded-lg 
+border border-gray-300 dark:border-slate-600 dark:bg-slate-700 focus:outline-none focus:ring-2 
+focus:ring-primary dark:focus:ring-secondary text-dark dark:text-light transition-colors duration
+300"></textarea> 
+                        </div> 
+                         
+<button type="submit" class="btn bg-primary hover:bg-secondary text-white w
+full py-3 rounded-lg font-bold transform transition-transform duration-300 hover:-translate-y-1 
+focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset
+primary/50"> 
+Send Message <i class="fas fa-paper-plane ml-2"></i> 
+</button> 
+</form> 
+</div> 
+</div> 
+</div> 
+</section> 
+<!-- Map Section --> 
+<!-- <div class="h-96 w-full"> 
+<iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.234567890123!2d
+ 48.12345678901234!3d8.123456789012345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1
+ m2!1s0x0%3A0x0!2zOMKwMDcnMjQuNCJOIDQ4wrAwNyczNi4xIkU!5e0!3m2!1sen!2sso!4v123
+ 4567890123!5m2!1sen!2sso"  
+width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" 
+referrerpolicy="no-referrer-when-downgrade" title="Puntland Aviation College 
+Location"></iframe> 
+</div>  -->
+<!-- Footer --> 
+<footer class="bg-slate-900 text-white pt-20 pb-10"> 
+<div class="container mx-auto px-4 sm:px-6 lg:px-8"> 
+<div class="grid grid-cols-1 md:grid-cols-4 gap-10"> 
+<!-- Column 1: Logo and Description --> 
+                <div> 
+                    <div class="flex items-center mb-6"> 
+                        <img src="nav logo.jpg" alt="Puntland Aviation College" class="h
+10"> 
+                        <span class="ml-2 text-xl font-bold text-secondary"></span> 
+                    </div> 
+                    <p class="text-gray-400 mb-6"> 
+                        Puntland Aviation College is the premier aviation training institution in Somalia, 
+dedicated to excellence in aviation education and producing world-class aviation professionals. 
+                    </p> 
+                    <div class="flex space-x-4"> 
+                        <a href="https://www.facebook.com/profile.php?id=100075988234914" class="text-gray-400 hover:text-white text-xl transition-colors 
+duration-300" aria-label="Facebook"> 
+                            <i class="fab fa-facebook"></i> 
+                        </a> 
+                        <a href="https://www.tiktok.com/@puntland_aviation?_t=ZM-8yOLGU9QXrh&_r=1" class="text-gray-400 hover:text-white text-xl transition-colors 
+duration-300" aria-label="Twitter"> 
+                            <i class="fab fa-tiktok"></i> 
+                        </a> 
+                        <a href="https://www.instagram.com/pac_collage1?igsh=ZGhyMmUxa3VpMnZj" class="text-gray-400 hover:text-white text-xl transition-colors 
+duration-300" aria-label="Instagram"> 
+                            <i class="fab fa-instagram"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+                 
+                <!-- Column 2: Quick Links --> 
+                <div> 
+                    <h3 class="text-xl font-bold mb-6 text-secondary">Quick Links</h3> 
+                    <ul class="space-y-3"> 
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors 
+duration-300">Home</a></li> 
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors 
+duration-300">About Us</a></li> 
+                        <li><a href="#programs" class="text-gray-400 hover:text-white transition-colors 
+duration-300">Programs</a></li> 
+                        <li><a href="#gallery" class="text-gray-400 hover:text-white transition-colors 
+duration-300">Gallery</a></li> 
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors 
+duration-300">Contact</a></li> 
+                    </ul> 
+                </div> 
+                 
+                <!-- Column 3: Programs --> 
+                <div> 
+                    <h3 class="text-xl font-bold mb-6 text-secondary">Programs</h3> 
+                    <ul class="space-y-3"> 
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration
+300">Airprot Operations</a></li> 
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration
+300">Air Traffic Control</a></li> 
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration
+300">Aviation Security</a></li> 
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration
+300">Flight Dsipatch</a></li> 
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration
+300">Short Courses</a></li> 
+                    </ul> 
+                </div> 
+                 
+                <!-- Column 4: Newsletter --> 
+                <div> 
+                    <h3 class="text-xl font-bold mb-6 text-secondary">Newsletter</h3> 
+                    <p class="text-gray-400 mb-6"> 
+                        Subscribe to our newsletter for the latest updates, news, and events from 
+Puntland Aviation College. 
+                    </p> 
+                    <form class="flex"> 
+                        <input type="email" placeholder="Your email" class="px-4 py-3 rounded-l-lg w-full 
+text-gray-900 focus:outline-none focus:ring-2 focus:ring-secondary"> 
+                        <button type="submit" class="bg-secondary text-white px-4 py-3 rounded-r-lg 
+hover:bg-blue-500 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring
+white focus:ring-offset-2 focus:ring-offset-secondary/50"> 
+                            <i class="fas fa-paper-plane"></i> 
+                        </button> 
+                    </form> 
+                </div> 
+            </div> 
+             
+<div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500"> 
+<p>&copy; 2025 Gorgor Technologies LTD. All rights reserved.</p> 
+<div class="flex justify-center space-x-6 mt-4"> 
+<a href="terms_of_service.html" class="text-gray-500 hover:text-white transition-colors duration
+300">Terms of Service</a> 
+
+</div> 
+</div> 
+</div> 
+</footer> 
+<!-- Back to Top Button --> 
+<button id="backToTop" class="fixed bottom-8 right-8 bg-primary dark:bg-secondary text
+white w-12 h-12 rounded-full shadow-lg flex items-center justify-center opacity-0 invisible 
+transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 
+focus:ring-offset-primary/50"> 
+<i class="fas fa-arrow-up"></i> 
+</button> 
+<!-- Scripts --> 
+<script>
+  // Wait for the page to fully load 
+  document.addEventListener('DOMContentLoaded', function () {
+    // Preloader 
+    const preloader = document.getElementById('preloader');
+    setTimeout(() => {
+      preloader.style.opacity = '0';
+      setTimeout(() => {
+        preloader.style.display = 'none';
+      }, 500);
+    }, 1500); // Increased timeout to ensure everything loads
+
+    // Dark Mode Toggle
+    const darkModeToggle = document.getElementById('darkModeToggle');
+    const darkModeToggleMobile = document.getElementById('darkModeToggleMobile');
+    const html = document.documentElement;
+    const darkModeToggleBall = document.querySelector('.dark-mode-toggle-ball');
+
+    // Check for saved user preference or system preference 
+    if (
+      localStorage.getItem('darkMode') === 'true' ||
+      (!localStorage.getItem('darkMode') && window.matchMedia('(prefers-color-scheme: dark)').matches)
+    ) {
+      html.classList.add('dark');
+      darkModeToggleBall.classList.add('translate-x-6');
+    }
+  });
+</script>
+
+<script> 
+
+             
+            // Toggle dark mode 
+            function toggleDarkMode() { 
+                html.classList.toggle('dark'); 
+                const isDark = html.classList.contains('dark'); 
+                localStorage.setItem('darkMode', isDark); 
+                darkModeToggleBall.classList.toggle('translate-x-6', isDark); 
+            };
+             
+            darkModeToggle.addEventListener('click', toggleDarkMode); 
+            darkModeToggleMobile.addEventListener('click', toggleDarkMode); 
+             
+            // Mobile Menu Toggle 
+            const hamburger = document.getElementById('hamburger'); 
+            const mobileMenu = document.getElementById('mobileMenu'); 
+             
+            hamburger.addEventListener('click', () => { 
+                hamburger.classList.toggle('active'); 
+                mobileMenu.classList.toggle('hidden'); 
+                mobileMenu.style.maxHeight = mobileMenu.classList.contains('hidden') ? '0' : 
+mobileMenu.scrollHeight + 'px'; 
+            }); 
+             
+            // Close mobile menu when clicking a link 
+            document.querySelectorAll('#mobileMenu a').forEach(link => { 
+                link.addEventListener('click', () => { 
+                    hamburger.classList.remove('active'); 
+                    mobileMenu.classList.add('hidden'); 
+                    mobileMenu.style.maxHeight = '0'; 
+                }); 
+            }); 
+             
+            // Navbar scroll effect 
+            const navbar = document.getElementById('navbar'); 
+             
+            window.addEventListener('scroll', () => { 
+                if (window.scrollY > 100) { 
+                    navbar.classList.add('shadow-lg'); 
+                    navbar.classList.remove('shadow-sm'); 
+                } else { 
+                    navbar.classList.remove('shadow-lg'); 
+                    navbar.classList.add('shadow-sm'); 
+                } 
+                 
+                // Back to top button 
+                const backToTop = document.getElementById('backToTop'); 
+                if (window.scrollY > 300) { 
+                    backToTop.classList.remove('opacity-0', 'invisible'); 
+                    backToTop.classList.add('opacity-100', 'visible'); 
+                } else { 
+                    backToTop.classList.remove('opacity-100', 'visible'); 
+                    backToTop.classList.add('opacity-0', 'invisible'); 
+                } 
+            }); 
+             
+            // Smooth scrolling for anchor links 
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => { 
+                anchor.addEventListener('click', function(e) { 
+                    e.preventDefault(); 
+                     
+                    const targetId = this.getAttribute('href'); 
+                    const targetElement = document.querySelector(targetId); 
+                     
+                    if (targetElement) { 
+                        window.scrollTo({ 
+                            top: targetElement.offsetTop - 80, 
+                            behavior: 'smooth' 
+                        }); 
+                    } 
+                }); 
+            }); 
+             
+            // Back to top button 
+            document.getElementById('backToTop').addEventListener('click', () => { 
+                window.scrollTo({ 
+                    top: 0, 
+                    behavior: 'smooth' 
+                }); 
+            }); 
+             
+            // GSAP Animations 
+            if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') { 
+                gsap.registerPlugin(ScrollTrigger); 
+                 
+                // Animate hero content 
+                gsap.from('.hero-content h1', { 
+                    duration: 1, 
+                    y: 50, 
+                    opacity: 0, 
+                    ease: 'power3.out' 
+                }); 
+                 
+                gsap.from('.hero-content p', { 
+                    duration: 1, 
+                    y: 50, 
+                    opacity: 0, 
+                    delay: 0.3, 
+                    ease: 'power3.out' 
+                }); 
+                 
+                gsap.from('.hero-content .btn', { 
+                    duration: 1, 
+                    y: 50, 
+                    opacity: 0, 
+                    delay: 0.6, 
+                    ease: 'power3.out' 
+                }); 
+                 
+                // Animate section headings 
+                gsap.utils.toArray('h2').forEach(heading => { 
+                    gsap.from(heading, { 
+                        scrollTrigger: { 
+                            trigger: heading, 
+                            start: 'top 80%', 
+                        }, 
+                        duration: 0.8, 
+                        y: 50, 
+                        opacity: 0, 
+                        ease: 'power3.out' 
+                    }); 
+                }); 
+                 
+                // Animate cards 
+                gsap.utils.toArray('.card-hover').forEach((card, i) => { 
+                    gsap.from(card, { 
+                        scrollTrigger: { 
+                            trigger: card, 
+                            start: 'top 75%', 
+                        }, 
+                        duration: 0.8, 
+                        y: 50, 
+                        opacity: 0, 
+                        delay: i * 0.1, 
+                        ease: 'power3.out' 
+                    }); 
+                }); 
+                 
+                // Animate gallery items 
+                gsap.utils.toArray('.gallery-item').forEach((item, i) => { 
+                    gsap.from(item, { 
+                        scrollTrigger: { 
+                            trigger: item, 
+                            start: 'top 80%', 
+                        }, 
+                        duration: 0.8, 
+                        y: 50, 
+                        opacity: 0, 
+                        delay: i * 0.1, 
+                        ease: 'power3.out' 
+                    }); 
+                }); 
+            } 
+             
+            // Form submission 
+            const contactForm = document.getElementById('contactForm'); 
+            if (contactForm) { 
+                contactForm.addEventListener('submit', function(e) { 
+                    e.preventDefault(); 
+                     
+                    // Simple form validation 
+                    const requiredFields = this.querySelectorAll('[required]'); 
+                    let isValid = true; 
+                     
+                    requiredFields.forEach(field => { 
+                        if (!field.value.trim()) { 
+                            field.classList.add('border-red-500'); 
+                            isValid = false; 
+                        } else { 
+                            field.classList.remove('border-red-500'); 
+                        } 
+                    }); 
+                     
+                    if (isValid) { 
+                        // Here you would typically send the form data to a server 
+                        alert('Thank you for your message! We will contact you soon.'); 
+                        this.reset(); 
+                    } else { 
+                        alert('Please fill in all required fields.'); 
+                    } 
+                }); 
+            } 
+             
+            // Partner logo animation 
+            const partnerScroll = document.querySelector('.partner-scroll'); 
+            if (partnerScroll) { 
+                // Duplicate partner logos for seamless scrolling 
+                const logos = partnerScroll.innerHTML; 
+                partnerScroll.innerHTML += logos; 
+// Pause animation on hover 
+partnerScroll.addEventListener('mouseenter', () => { 
+partnerScroll.style.animationPlayState = 'paused'; 
+}); 
+partnerScroll.addEventListener('mouseleave', () => { 
+partnerScroll.style.animationPlayState = 'running'; 
+}); 
+} 
+; 
+// Debugging 
+console.log("CDN Status:"); 
+console.log("Tailwind loaded:", typeof tailwind !== 'undefined'); 
+console.log("GSAP loaded:", typeof gsap !== 'undefined'); 
+console.log("Font Awesome loaded:", document.querySelector('.fa-font-awesome') !== 
+null); 
+</script> 
+</body> 
+</html> 
